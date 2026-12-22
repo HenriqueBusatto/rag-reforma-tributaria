@@ -1,0 +1,21 @@
+[project]
+name = "rag-reforma-tributaria"
+version = "0.1.0"
+description = "Vitrine e harness de avaliação de um assistente RAG sobre CBS e IBS"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{ name = "José Henrique Pizzol Busatto" }]
+license = { file = "LICENSE" }
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "--strict-markers"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]
